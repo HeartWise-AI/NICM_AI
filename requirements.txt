@@ -6,7 +6,7 @@ keras_applications==1.0.8
 kapre==0.3.7
 protobuf==7.36.*
 fastparquet==2024.2.0
-fsspec==2025.3.0
-pyarrow==23.0.1
+fsspec==2026.6.0
+pyarrow==26.0.1
 openpyxl
 ramjam==2.11.0
